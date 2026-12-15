@@ -66,7 +66,7 @@ For more information on CJA Reports APIs, see the [CJA API reference](https://de
 
 The Reporting API enforces rate limits to ensure optimal performance:
 
-- **Requests per minute**: 60 requests per minute per organization
+- **Requests per minute**: 120 requests per minute per user
 - **Concurrent requests**: Maximum 6 concurrent requests per organization
 
 ## Report execution limits
